@@ -1,0 +1,263 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dasis Coding</title>
+    <link rel="icon" type="image/x-icon" href="{% static 'images/favicon.jpeg' %}">
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+    <link href="https://unpkg.com/aos@next/dist/aos.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Allura&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Allura&family=Great+Vibes&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Pinyon+Script&display=swap" rel="stylesheet">
+</head>
+<!-- Other page content ... -->
+
+<body>
+
+    <!-- Navbar Section -->
+    <nav id="navbar" class="flex s-around bg-color">
+        <div class="left-nav">
+            <h2 class="t-white">Dasis Codes</h2>
+        </div>
+        <div class="right-nav">
+            <ul class="flex">
+                <li><a href="#home" class="t-white roboto">Home <i class="fa-solid fa-house"></i></a></li>
+                <li><a href="#about" class="t-white roboto">About Me <i class="fa-solid fa-user"></i></a></li>
+                <li><a href="#skills" class="t-white roboto">Skills <i class="fa-solid fa-code"></i></a></li>
+                <li><a href="#Projects" class="t-white roboto">Projects <i class="fas fa-project-diagram"></i></a></li>
+                <li><a href="#Contact" class="t-white roboto">Contact <i class="fa-solid fa-rocket"></i></a></li>
+            </ul>
+        </div>
+    </nav>
+
+
+
+    <!-- Home Section -->
+    <section id="home" class="flex s-around sw-80 m-auto">
+        <div class="about-left flex" data-aos="fade-up" data-aos-duration="1200" data-aos-delay="200">
+            <div class="home-left flex items-center">
+                <div class="home-content">
+                    <h6 class="poppinss">Hi, I'm</h6>
+                    <h1 class="animate__animated animate__flip animate__delay-1s t-white">Dasis Codes</h1>
+                    <h4 class="poppinss">Python Developer</h4>
+                    <div class="about-right flex s-center items-center" data-aos="fade-down" data-aos-duration="1200">
+                        <a href="#" target="_blank">
+                            <button class="btn poppins">Resume</button></a>
+                    </div>
+                    <div class="about-right flex s-center my-2" data-aos="fade-down" data-aos-duration="1200">
+                        <a href="#" target="_blank">
+                            <button class="btn live poppins">Let's Talk</button></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="about-right flex s-center items-center" data-aos="fade-down" data-aos-duration="1200">
+            <img src="{% static 'images/coding.png' %}" alt="" style="height: 400px; width: 400px;">
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h1 class="t-center my-2 t-white f-2" data-aos="fade-down" data-aos-duration="1000">
+            About Me
+        </h1>
+
+        <div class="about-container flex s-around">
+
+            <!-- LEFT IMAGE -->
+            <div class="about-left flex s-center items-center" data-aos="fade-right" data-aos-duration="1200">
+                <img src="{% static 'images/coding2.png' %}" alt="" style="height: 400px; width: 400px;">
+            </div>
+
+            <!-- RIGHT CONTENT -->
+            <div class="about-right flex" data-aos="fade-left" data-aos-duration="1200" data-aos-delay="200">
+                <div class="about-content">
+                    <h1 class="t-white m-b-1 poppins" data-aos="zoom-in" data-aos-delay="300">
+                        Dasis Codes
+                    </h1>
+                    <p class="t-white poppins" data-aos="fade-up" data-aos-delay="500">
+                        My name is Saad. I am a python developer and a data analyst.
+                        I work as a freelancer. I am fresher, I’m passionate about creating
+                        quality products that meet all of the customer’s needs, and I love
+                        learning new techniques and technologies that allow me to make that happen.
+                        I generally enjoy all of my job.
+                    </p>
+                    <div class="about-right my-2 buttons dropdown" data-aos="fade-down" data-aos-duration="1200">
+                        <a href="#" class="btn live dropdown-btn">
+                            Hire Me
+                        </a>
+
+                        <div class="dropdown-menu">
+                            <a href="" class="dropdown-item">On Fiverr</a>
+                            <a href="" class="dropdown-item">On Contra</a>
+                            <a href="" class="dropdown-item">On Guru</a>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <h1 class="t-center my-2 t-white f-2" data-aos="fade-up" data-aos-duration="1000">
+            My Skills
+        </h1>
+        <div class="services-container flex s-around h-50">
+            <div class="about-left flex s-center items-center" data-aos="zoom-in" data-aos-duration="1200">
+                <img src="{% static 'images/skills.png' %}" alt="" style="height: 300px; width: 300px;">
+            </div>
+            <div class="about-right flex" data-aos="zoom-out" data-aos-duration="1200" data-aos-delay="200">
+                <div class="skills-right flex items-center">
+                    <div class="skillss-container">
+                        <div class="python bar p-relative"><span class="bar-content left t-white">Python</span><span
+                                class="bar-content right-skills t-white">90%</span></div>
+                        <div class="html bar p-relative"><span class="bar-content left t-white">Postgresql</span><span
+                                class="bar-content right-skills t-white">90%</span></div>
+                        <div class="css bar p-relative"><span class="bar-content left t-white">CSS</span><span
+                                class="bar-content right-skills t-white">80%</span></div>
+                        <div class="mysql bar p-relative"><span class="bar-content left t-white">HTML</span><span
+                                class="bar-content right-skills t-white">80%</span></div>
+                    </div>
+                </div>
+            </div>
+
+    </section>
+
+
+
+    <!-- Projects Section -->
+    <div class="container my-4">
+
+        <section id="Projects">
+            <h1 class="t-center my-2 t-white f-2" data-aos="flip-up" data-aos-duration="1000" data-aos-delay="400">
+                Projects
+            </h1>
+            <div class="projects-container flex s-center">
+                <div class="about-center flex" data-aos="flip-left" data-aos-duration="1200" data-aos-delay="200">
+                    <div class="projects-item flex f-col s-center items-center">
+
+                        <h1 class="t-white poppins">Blog Website</h1>
+                        <p class="t-white poppins"> This is a Blog website, made using flask.
+                            The website has nice visuals and various functions.
+                            The website has a light theme and a dark theme that will make the website look good.
+                            This website has multiple properties. I hope you like the website.</p>
+                        <div class="buttons flex s-around">
+                            <a href="https://github.com/s11s-mehar/SBapp.git" target="_blanks"
+                                class="btn m-top live">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-center flex" data-aos="flip-right" data-aos-duration="1200" data-aos-delay="200">
+                    <div class="projects-item flex f-col s-center items-center">
+
+                        <h1 class="t-white poppins">Portfolio</h1>
+                        <p class="t-white poppins">This is a portfolio website which is created with Django, HTML,CSS
+                            and
+                            Javascript which describe my skill and knowledge.This portfolio website showcases owner's
+                            work
+                            in a
+                            sleek and minimalist design, allowing the focus to be on the content itself. The layout is
+                            uncluttered, making it easy for visitors to navigate and explore my projects.</p>
+                        <div class="buttons flex s-around">
+                            <a href="" target="_blanks" class="btn m-top live">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+    </div>
+
+    <!-- Contact Me Section -->
+    <section id="Contact" class="m-b-1">
+        <h1 class="t-center my-2 t-white f-2" data-aos="slide-right" data-aos-duration="1000" data-aos-delay="300">
+            Contact Me
+        </h1>
+        <div class="contact-container flex s-around items-centers">
+            <div class="form" id="contactForm">
+
+                <form method="POST">
+                    {% csrf_token %}
+
+                    <!-- FORM FIELDS -->
+                    <div class="about-center flex" data-aos="slide-left" data-aos-duration="1200" data-aos-delay="200">
+                        <div class="name form-div">
+                            <input type="text" name="name" class="poppins" placeholder="Enter Your Name" required>
+                        </div>
+                    </div>
+                    <div class="about-center flex" data-aos="slide-right" data-aos-duration="1200" data-aos-delay="200">
+                        <div class="email form-div">
+                            <input type="email" name="email" class="poppins" placeholder="Enter Your Email" required>
+                        </div>
+                    </div>
+                    <div class="about-center flex" data-aos="slide-left" data-aos-duration="1200" data-aos-delay="200">
+                        <div class="phone form-div">
+                            <input type="tel" name="phone" class="poppins" placeholder="Enter Your Phone" required>
+                        </div>
+                    </div>
+                    <div class="about-center flex" data-aos="slide-right" data-aos-duration="1200" data-aos-delay="200">
+                        <div class="textarea form-div">
+                            <textarea name="text" cols="30" rows="10" class="poppins" placeholder="Enter Message"
+                                required></textarea>
+                        </div>
+                    </div>
+
+                    <!-- SUBMIT BUTTON -->
+                    <div class="about-center flex" data-aos="slide-left" data-aos-duration="1200" data-aos-delay="200">
+                        <button type="submit" class="btn btn live">
+                            Send
+                        </button>
+                    </div>
+                </form>
+
+            </div>
+        </div>
+
+
+    </section>
+
+    <!-- Footer Section -->
+    <footer id="footer">
+        <ul class="flex s-center w-80 m-auto my-2 res">
+            <li><a href="#home" class="poppinss">Home</a></li>
+            <li><a href="#about" class="poppinss">About</a></li>
+            <li><a href="#skills" class="poppinss">Skills</a></li>
+            <li><a href="#projects" class="poppinss">Projects</a></li>
+            <li><a href="#portfolio" class="poppinss">Portfolio</a></li>
+        </ul>
+        <ul class="flex s-center w-80 font-awesome ">
+            <a href="" target="_blank">
+                <li><i class="fa-brands fa-linkedin-in"></i></li>
+            </a>
+            <a href="" target="_blank">
+                <li><i class="fa-brands fa-github"></i></li>
+            </a>
+            <a href="" target="_blank">
+                <li><i class="fa-brands fa-instagram"></i></li>
+            </a>
+
+        </ul>
+        <p class="t-center my-2 poppins">&copy; All Rights Reserved - <span class="cpy-white poppins">Dasis Coding
+            </span></p>
+
+    </footer>
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: true
+        });
+    </script>
+
+</body>
+
+</html>
